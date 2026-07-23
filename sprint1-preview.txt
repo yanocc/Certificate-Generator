@@ -1,0 +1,227 @@
+
+CERTIFICATE GENERATOR — SPRINT 1
+========================================================
+Names loaded: 217
+
+Filename preview:
+  1. Paula Palangeo Falisong -> Falisong.pdf
+  2. John Alfred Sabanal Nagret -> Nagret - John.pdf
+  3. Brenna Jane Guiang Valdez -> Valdez.pdf
+  4. Megan Rose Fajardo Blanco -> Blanco.pdf
+  5. Karl Marloe Maulion Ochoa -> Ochoa.pdf
+  6. Marilyn Rios San Pedro -> San Pedro.pdf
+  7. Abegail Lendio Comanda -> Comanda.pdf
+  8. Leonielyn Gamutan Malicay -> Malicay.pdf
+  9. Mary Grace Cordova Mante -> Mante.pdf
+ 10. Cyril Corvera Acedo -> Acedo.pdf
+ 11. Michelle Adato Macalintal -> Macalintal.pdf
+ 12. Myra Salaria Swin -> Swin.pdf
+ 13. Sheryll Raz Eguia -> Eguia.pdf
+ 14. Mae Joy Davin Domine -> Domine.pdf
+ 15. Eleonor Galindez Tariman -> Tariman.pdf
+ 16. Abegael Botalon Tallada -> Tallada.pdf
+ 17. Remylyn Aquino Daproza -> Daproza.pdf
+ 18. Allan Bobier Monforte -> Monforte.pdf
+ 19. Ritchel Mae Lazarte Anino -> Anino - Ritchel.pdf
+ 20. Reich Michelle Toñacao Lazarte -> Lazarte.pdf
+ 21. Cristian Dismas Anino -> Anino - Cristian.pdf
+ 22. Danilo Barraza Solayao -> Solayao.pdf
+ 23. Margott Macie Guillano Mendoza -> Mendoza - Margott.pdf
+ 24. Emylie Alvarez Lantoria -> Lantoria.pdf
+ 25. Christelyn Rosario Quimlat -> Quimlat.pdf
+ 26. Dianne Rose Magcawas Katigbak -> Katigbak.pdf
+ 27. Delia Cadag Villanueva -> Villanueva - Delia.pdf
+ 28. Clarissa Mae Jeanne Gonzalez Labalan -> Labalan.pdf
+ 29. Rachelle Anne Untalan Sison -> Sison.pdf
+ 30. Bonifacio Turingan Atencio -> Atencio.pdf
+ 31. Nellie Poliquit Ruaya -> Ruaya.pdf
+ 32. Raquel Adelan Nacario -> Nacario.pdf
+ 33. Emerefil Chiza Palconit Tan -> Tan.pdf
+ 34. Editha Agripa Almilla -> Almilla.pdf
+ 35. Aldvin Bacay Evangelista -> Evangelista.pdf
+ 36. Ernesto Taberna Santiago -> Santiago - Ernesto.pdf
+ 37. Rosemarie Consigna Arcaya -> Arcaya.pdf
+ 38. Janet Adosa Nacion -> Nacion.pdf
+ 39. Ma. Cristina Barrera Villanueva -> Villanueva - Ma. Cristina.pdf
+ 40. Berneice Abigail Castillo Obina -> Obina.pdf
+ 41. Maryjane Rosales Rosales -> Rosales.pdf
+ 42. Lilibeth Perez Matusalem -> Matusalem.pdf
+ 43. Catalina Ilagan Manigbas -> Manigbas.pdf
+ 44. Celeste Aguila Baguna -> Baguna.pdf
+ 45. Rica Joy Reyes Abarquez -> Abarquez.pdf
+ 46. Kriss Annabelle Quilaton Flores -> Flores - Kriss.pdf
+ 47. Caryl Ann Castor Cusi -> Cusi.pdf
+ 48. April Rio Rosales Aldaba -> Aldaba.pdf
+ 49. Jozah Bulanhagui Castillo -> Castillo.pdf
+ 50. Evangeline Tanawit Fernandez -> Fernandez - Evangeline.pdf
+ 51. Dina Paningbatan Aquino -> Aquino - Dina.pdf
+ 52. Maria Clarisse Bondoc Cuaresma -> Cuaresma.pdf
+ 53. Ana Marie Pastor Angeles -> Angeles.pdf
+ 54. Crezyl Ian Cabico Aduca -> Aduca.pdf
+ 55. Vanessa Perez Bacquian -> Bacquian.pdf
+ 56. Lynnie Suga Tandoc -> Tandoc.pdf
+ 57. Arlene Ytang Reyes -> Reyes - Arlene.pdf
+ 58. Delia Rayos Miguel -> Miguel.pdf
+ 59. Alejandra Adora Yan Mayo -> Mayo.pdf
+ 60. Christopher Padilla Viray -> Viray.pdf
+ 61. Sheree Villanueva Ambrocio -> Ambrocio.pdf
+ 62. Stephanie Orias Buena -> Buena.pdf
+ 63. Eloisa Gay Alagao Ayson -> Ayson - Eloisa.pdf
+ 64. Helen Alagao Ayson -> Ayson - Helen.pdf
+ 65. Geron De Vera Sanchez -> Sanchez.pdf
+ 66. John Lester Gonzales Cruz -> Cruz.pdf
+ 67. Christine Ann Muñoz Silao -> Silao.pdf
+ 68. Laarni Baraquio Tabadero -> Tabadero.pdf
+ 69. Jennifer Riparip Campos -> Campos.pdf
+ 70. Belinda Magbatoc Socorin -> Socorin.pdf
+ 71. Glorylyn Cruz Pimentel -> Pimentel.pdf
+ 72. Ivy Rose Velasco Hipolito -> Hipolito.pdf
+ 73. Kathrina Paula Capian Tomas -> Tomas.pdf
+ 74. Melicia Alisot Fausto -> Fausto.pdf
+ 75. Vina Mamanta Calis -> Calis.pdf
+ 76. Marites Prejillana Ramos -> Ramos.pdf
+ 77. Richel Vila Sandoval -> Sandoval.pdf
+ 78. Yolanda Sagat Pangilinan -> Pangilinan - Yolanda.pdf
+ 79. Noel Castro Lacambra -> Lacambra.pdf
+ 80. Sheryl Bastawang Azarcon -> Azarcon.pdf
+ 81. Marlene Velario Fernandez -> Fernandez - Marlene.pdf
+ 82. Ma. Rose De Guzman Samarita -> Samarita.pdf
+ 83. Sherry Lee Lopez Garcia -> Garcia - Sherry.pdf
+ 84. Prime Portia Estrada Bautista -> Bautista.pdf
+ 85. Ma Glycell Ponce De Guzman -> De Guzman.pdf
+ 86. Maricel Jamisola De Leon -> De Leon.pdf
+ 87. Janine Hilomen Macanlalay -> Macanlalay.pdf
+ 88. Vernalyn Dela Cruz Posadas -> Posadas.pdf
+ 89. Annale Lamban Ferrer -> Ferrer.pdf
+ 90. Nedy Cruz Zacarias -> Zacarias.pdf
+ 91. Veronica Manuel Naungayan -> Naungayan.pdf
+ 92. Angele Aquino Corpuz -> Corpuz - Angele.pdf
+ 93. Rowena Aquino Esteban -> Esteban.pdf
+ 94. Angele Aquino Corpuz -> Corpuz - Angele (2).pdf
+ 95. Marissa Taloban Rivera -> Rivera.pdf
+ 96. Wilma Agsalud Maiquez -> Maiquez.pdf
+ 97. Katherine Do De Vera -> De Vera.pdf
+ 98. Caroline Orquin Terrado -> Terrado.pdf
+ 99. Cecilia Bruan Corpuz -> Corpuz - Cecilia.pdf
+100. Apple Sanchez Sagun -> Sagun.pdf
+101. Alma Untalan Solomon -> Solomon.pdf
+102. Janice Taluban Garcia -> Garcia - Janice.pdf
+103. Salud Lopez Villanueva -> Villanueva - Salud.pdf
+104. Lovely Katrina De Vera Boniel -> Boniel.pdf
+105. Margarita Bacolod Sareno Bacolod -> Bacolod.pdf
+106. Lucila Castor Domingo Castor -> Castor.pdf
+107. Leo Frank Tumanan Lamban -> Lamban.pdf
+108. Giselle Sadural Cariño -> Cariño.pdf
+109. Liezl Boban Teves -> Teves.pdf
+110. Arha Soriano Mendoza -> Mendoza - Arha.pdf
+111. Veneranda Escarieses Almirez -> Almirez.pdf
+112. Athena Mae Joy Almarez Dela Vega -> Dela Vega.pdf
+113. Erika Ochea Dizon -> Dizon.pdf
+114. Marilyn Camano Soriao -> Soriao.pdf
+115. Archielyn Abad Semanero -> Semanero.pdf
+116. Kimberly Escover Nario -> Nario.pdf
+117. Rasselle Cuison Ong -> Ong.pdf
+118. Josie Mendoza Decin -> Decin.pdf
+119. Carina Dela Cruz Flores -> Flores - Carina.pdf
+120. Maria Francia Antonio Velasco -> Velasco - Maria.pdf
+121. Aiza Marcial Andal -> Andal.pdf
+122. Jovena Agao Yasin -> Yasin.pdf
+123. Gretchen Tranquilo Tarnate -> Tarnate.pdf
+124. Yolanda Cabbab Arcaina -> Arcaina.pdf
+125. Gesselle Burgos Andrion -> Andrion.pdf
+126. Joanne Laciste Claravall -> Claravall.pdf
+127. Juby Acosta Villanueva -> Villanueva - Juby.pdf
+128. Cherish Merle Briones -> Briones.pdf
+129. Marites Peña Reboldela -> Reboldela.pdf
+130. Joy Cabral Munoz -> Munoz.pdf
+131. Ruby Anna Mayor Rosalda -> Rosalda.pdf
+132. Myra Riparip Escaño -> Escaño.pdf
+133. April Joy Sintos Baba Sintos -> Sintos.pdf
+134. Leah Silvestre Suagan -> Suagan.pdf
+135. Rene Rose Cuentes Aquino -> Aquino - Rene.pdf
+136. Jeliberth Pagayon Punto -> Punto.pdf
+137. Manilyn Agwayas Ancheta -> Ancheta.pdf
+138. Nancy Sampang Estrella -> Estrella.pdf
+139. Rahma Paca-Ambung Mustapha -> Mustapha.pdf
+140. Carmela Maaño Santos -> Santos.pdf
+141. Genalyn Guiwa Sih -> Sih.pdf
+142. Janice Villanueva Catalan -> Catalan.pdf
+143. Monina Obliga Abulibdeh -> Abulibdeh.pdf
+144. Myla Bergonio Sagmit -> Sagmit - Myla.pdf
+145. Myla Bergonio Sagmit -> Sagmit - Myla (2).pdf
+146. Jeric Gagarin Pangilinan -> Pangilinan - Jeric.pdf
+147. Roland Avellana Quiozon -> Quiozon - Roland.pdf
+148. Marian Nerissa Mateo Perez -> Perez - Marian.pdf
+149. Reiny Rose Aquino Ebora -> Ebora.pdf
+150. Florie Lyn Nuada Quiozon -> Quiozon - Florie.pdf
+151. Daiserie Lumanglas Reyes -> Reyes - Daiserie.pdf
+152. Ericris Froyalde Requinala -> Requinala.pdf
+153. Niño Salvador Galicia Hernandez -> Hernandez - Niño.pdf
+154. Sherlina Hernandez Dela Torre -> Dela Torre - Sherlina.pdf
+155. Shiela Acuňa Macatangay -> Macatangay.pdf
+156. Arvey Paredes Orot -> Orot.pdf
+157. Karen Viola Bangelisan -> Bangelisan.pdf
+158. Alma Berdulaga Catriz -> Catriz.pdf
+159. Jocelyn Igno Bayot -> Bayot - Jocelyn.pdf
+160. Rhena Joan Arrieta Santella -> Santella.pdf
+161. Irine Villanueva Tupaz -> Tupaz.pdf
+162. Marby Ascueta Idica -> Idica.pdf
+163. Rey Shirl B. De Los Santos Bitonio De Los Santos -> De Los Santos.pdf
+164. Melanie Navarro Gulmatico -> Gulmatico.pdf
+165. Shamae Agbon Cagbabanua -> Cagbabanua.pdf
+166. Roselyn Gaba Mata -> Mata.pdf
+167. Jocelyn Igno Bayot -> Bayot - Jocelyn (2).pdf
+168. Eddiesen P Tumbaga -> Tumbaga.pdf
+169. Christian Mae Juan Garcia -> Garcia - Christian.pdf
+170. Dennis Laynesa Dancalan -> Dancalan.pdf
+171. Shindy Hernandez Tupig -> Tupig.pdf
+172. Reynalyn Ramos Tagapan -> Tagapan.pdf
+173. Anabel Joaquino Intong -> Intong.pdf
+174. Daisy Paz De Jesus -> De Jesus.pdf
+175. Lerlane Tabag Pascual -> Pascual.pdf
+176. Melisa Viduya Oris -> Oris.pdf
+177. Marilou Celestial Buenaagua -> Buenaagua.pdf
+178. Estrella Tapangan Omas-As -> Omas-As.pdf
+179. Sharon Velasco Valle Velasco -> Velasco - Sharon.pdf
+180. Eleazar Cababan Hernandez -> Hernandez - Eleazar.pdf
+181. Agnes Acosta Delatina Acosta -> Acosta.pdf
+182. Julieto Benito Blasco Dela Torre -> Dela Torre - Julieto.pdf
+183. Crisell Bermas Ombayan -> Ombayan.pdf
+184. Abegail Bendijo Perez -> Perez - Abegail.pdf
+185. Ivy Jasmin Ocampo Torres - Cristo -> Cristo.pdf
+186. Evangeline Zolina Castro -> Castro - Evangeline.pdf
+187. Marieta Lecuanan Gabuat -> Gabuat.pdf
+188. Orchid Euraoba Gocotano -> Gocotano.pdf
+189. Angela Acosta Avila -> Avila.pdf
+190. Genevieve Lareza Besana -> Besana.pdf
+191. Jaymar Dulalia Vargas -> Vargas.pdf
+192. Roda Tolbe Arellano -> Arellano.pdf
+193. Rahima Esmael Taja -> Taja.pdf
+194. Rona Cruz Castro -> Castro - Rona.pdf
+195. Cherish Jade Sabanal Nagret -> Nagret - Cherish.pdf
+196. Norolain Decampong Guro -> Guro.pdf
+197. Pevie Naingue Abapo -> Abapo.pdf
+198. Hermiliza Anne Valdez Bernabe -> Bernabe - Hermiliza.pdf
+199. Daisy Rodriguez Acas -> Acas.pdf
+200. Sherwin Melegrito Bernabe -> Bernabe - Sherwin.pdf
+201. Juvy Leonino Buhion -> Buhion.pdf
+202. Evelyn Ravina Manahan -> Manahan.pdf
+203. Hannah May Valdez Dayrit -> Dayrit.pdf
+204. Alfredo Becoy Paghasian Jr -> Jr.pdf
+205. Miriam Castro Santiago -> Santiago - Miriam.pdf
+206. Cherryl Balansag Estabas -> Estabas.pdf
+207. Belinda Villamor Jeresano -> Jeresano.pdf
+208. Jimmy Jr Madrid Quinto -> Quinto.pdf
+209. Lovely Mejia Taǹedo -> Taǹedo.pdf
+210. Marriane May Lamorena Querido -> Querido.pdf
+211. Mary Jehova Recto Gacusan -> Gacusan.pdf
+212. Leonila Diaz Miranda -> Miranda.pdf
+213. Luningning Mendoza Galo -> Galo.pdf
+214. Emily Bermejo Mosqueda -> Mosqueda.pdf
+215. Dennis Santos Galvez -> Galvez - Dennis.pdf
+216. Bella Enrile Galvez -> Galvez - Bella.pdf
+217. Mark Jun D. Bonghanoy -> Bonghanoy.pdf
+
+========================================================
+Sprint 1 passed: Word reading and filename generation work.
+No PDFs were generated yet; that begins in Sprint 2/3.
